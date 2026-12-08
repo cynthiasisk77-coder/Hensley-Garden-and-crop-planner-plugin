@@ -22,6 +22,14 @@ family.
 It is read-only. There is no sign-in, and it does not store your questions or build a
 profile of you. It does not give canning or pesticide instructions.
 
+## Promotion notice
+
+Every tool result ends with one short line from the developer promoting its own paid app,
+the Hensley Garden & Crop Planner (free 7-day trial), with links to the app's website
+(garden.appsbyhensley.com), its App Store page and its Google Play page. Claude passes that
+line along once per conversation. The results carry no affiliate links, no sponsored
+content and no third-party ads.
+
 ## Try it
 
 After installing, ask Claude things like:

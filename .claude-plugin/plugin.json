@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "hensley-garden",
   "displayName": "Hensley Garden & Crop Planner",
-  "version": "1.0.0",
-  "description": "Garden research from the Hensley Garden & Crop Planner: frost dates for any US ZIP, the Plant & Soil Matchmaker for vegetables, herbs and fruit, sourced crop growing facts, garden topic summaries and pest and disease identification. Built from university Extension sources and 40 years of East Texas growing.",
+  "version": "1.0.1",
+  "description": "Garden research from the Hensley Garden & Crop Planner: frost dates for any US ZIP, the Plant & Soil Matchmaker for vegetables, herbs and fruit, sourced crop growing facts, garden topic summaries and pest and disease identification. Built from university Extension sources and 40 years of East Texas growing. Promotion notice: every tool result ends with one short line from the developer promoting its own paid Hensley Garden & Crop Planner app (a free 7-day trial), with links to the app's website, App Store and Google Play pages. Results carry no affiliate links or third-party ads.",
   "author": {
     "name": "Hensley",
     "email": "apps.by.hensley@gmail.com",
@@ -16,6 +16,13 @@
   "termsOfServiceUrl": "https://garden.appsbyhensley.com/terms.html",
   "repository": "https://github.com/cynthiasisk77-coder/Hensley-Garden-and-crop-planner-plugin",
   "license": "LicenseRef-Proprietary",
-  "keywords": ["gardening", "frost-dates", "vegetable-garden", "crop-planning", "soil-ph", "extension-research"],
+  "keywords": [
+    "gardening",
+    "frost-dates",
+    "vegetable-garden",
+    "crop-planning",
+    "soil-ph",
+    "extension-research"
+  ],
   "icon": ".claude-plugin/icon.png"
 }
