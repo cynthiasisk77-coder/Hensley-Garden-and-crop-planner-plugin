@@ -8,9 +8,9 @@ family.
 
 - **Frost dates** for any US ZIP code (NOAA 1991–2020 climate normals), with the length of
   the frost-free season.
-- **Plant & Soil Matchmaker:** tell it your ZIP and, if you know them, your sun, soil pH,
-  soil type and whether you grow in the ground, a raised bed or containers. It checks over
-  150 vegetables, herbs and fruits against your frost dates, season length, rainfall, summer
+- **Plant & Soil Matchmaker:** tell it your ZIP, your sun and whether you grow in the ground,
+  a raised bed or containers (and your soil pH and soil type, if you know them). It checks
+  197 vegetables, herbs and fruits against your frost dates, season length, rainfall, summer
   heat and USDA zone, and lists the best fits with a reason for each.
 - **Crop facts:** seed depth, spacing, sun, water, soil pH, days to harvest and when to plant,
   each with its Extension source, plus a Hensley family tip when there is one.
@@ -32,7 +32,7 @@ content and no third-party ads.
 
 ## Try it
 
-After installing, ask Claude things like:
+Once it is added to Claude, ask things like:
 
 ```text
 When is the last frost for ZIP 75701?
@@ -40,11 +40,6 @@ What should I plant in my raised bed? ZIP 75701, full sun, soil pH 6.2.
 How far apart do I plant okra?
 Something is putting holes in my squash leaves. What could it be?
 ```
-
-## Install
-
-In Claude, open the plugin directory, search for **Hensley Garden**, and select **Install**.
-In Claude Code, run `/plugin`, find Hensley Garden & Crop Planner, and install it.
 
 ## The full app
 
